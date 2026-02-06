@@ -1,0 +1,4 @@
+obj_pal.bin
+obj_pal01.dat
+obj_palxx.dat
+obj_pal05.dat
